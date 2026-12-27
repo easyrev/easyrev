@@ -2,10 +2,9 @@
   <img src="https://cdn.jsdelivr.net/gh/easyrev/easyrev@main/assets/header.jpg" alt="Misty blue dunes lit by a soft amber glow" width="100%">
 </p>
 
-Working on **AI data infrastructure** and **distributed multimodal data pipelines** — turning raw text, image, audio, and video corpora into reliable, high-throughput training datasets.
+I work on **distributed data pipelines for multimodal training**, from filtering and deduplication in [Data-Juicer](https://github.com/datajuicer/data-juicer) to columnar storage in [Lance](https://github.com/lance-format/lance).
 
-- **Distributed DataFlow & Deduplication** ([Data-Juicer](https://github.com/datajuicer/data-juicer/pulls?q=is%3Apr+is%3Amerged+author%3Aeasyrev), [Ray Data](https://github.com/ray-project/ray/pulls?q=is%3Apr+author%3Aeasyrev)) — streaming Arrow/JSON ingestion, zero-copy column projection and filtering on `RayDataset` ([#1482](https://github.com/datajuicer/data-juicer/pull/1482), [#1459](https://github.com/datajuicer/data-juicer/pull/1459)), bounded-memory SimHash and batched Ray/Redis exact deduplication ([#1457](https://github.com/datajuicer/data-juicer/pull/1457), [#1458](https://github.com/datajuicer/data-juicer/pull/1458)), and multimodal image/video dedup correctness ([#1485](https://github.com/datajuicer/data-juicer/pull/1485)).
-- **Multimodal Storage & Dataset Versioning** ([Lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+is%3Amerged+author%3Aeasyrev)) — bounded-memory streaming reads and encodes for wide columnar layouts ([#13583](https://github.com/lance-format/lance/pull/13583), [#12869](https://github.com/lance-format/lance/pull/12869), [#12525](https://github.com/lance-format/lance/pull/12525)), Blob v2 descriptor reads ([#13574](https://github.com/lance-format/lance/pull/13574)), session memory limits ([#12794](https://github.com/lance-format/lance/pull/12794)), and transactional commit/index conflict handling ([#11230](https://github.com/lance-format/lance/pull/11230), [#10341](https://github.com/lance-format/lance/pull/10341)).
+I like systems with clear boundaries and problems that cross them. How we select training data shapes how we store it, and how we store it shapes which quality checks we can afford to run at scale.
 
 <details>
 <summary>Merged pull requests</summary>
@@ -45,3 +44,7 @@ Working on **AI data infrastructure** and **distributed multimodal data pipeline
 <!-- merges:end -->
 
 </details>
+
+<p align="center">
+  <img src="./assets/pipeline.svg" alt="An amber audio sample moves through a versioned dataset into a training batch and is traced back to its source." title="Amber follows one sample through the pipeline." width="80%">
+</p>
