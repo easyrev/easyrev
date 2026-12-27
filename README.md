@@ -6,6 +6,10 @@ I work on **distributed data pipelines for multimodal training**, from filtering
 
 I like systems with clear boundaries and problems that cross them. How we select training data shapes how we store it, and how we store it shapes which quality checks we can afford to run at scale.
 
+<p align="center">
+  <img src="./assets/pipeline.svg" alt="An amber audio sample moves through a versioned dataset into a training batch and is traced back to its source." title="Amber follows one sample through the pipeline." width="80%">
+</p>
+
 <details>
 <summary>Merged pull requests</summary>
 
@@ -44,7 +48,3 @@ I like systems with clear boundaries and problems that cross them. How we select
 <!-- merges:end -->
 
 </details>
-
-<p align="center">
-  <img src="./assets/pipeline.svg" alt="An amber audio sample moves through a versioned dataset into a training batch and is traced back to its source." title="Amber follows one sample through the pipeline." width="80%">
-</p>
